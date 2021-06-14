@@ -29,7 +29,7 @@ after attaching your LilyPad board to your toy. using a stuffing of your choice 
 Make an adorable, lovable, cuddle-able Cookie Monster toy who loves cookies! His eyes light up blue when you give him a cookie, but red if you give him a carrot. Shaker motors vibrate in his stomach if Cookie Monster hasn't had something to eat for a while.
 
 This project was created for Things That Think 2012, a class at the University of Colorado      
-[[https://content.instructables.com/ORIG/FUV/SB6C/H1KHAGCT/FUVSB6CH1KHAGCT.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=acdbd3d3624ece163bf95117c63a1c2f]]
+[[[[https://content.instructables.com/ORIG/FUV/SB6C/H1KHAGCT/FUVSB6CH1KHAGCT.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=acdbd3d3624ece163bf95117c63a1c2f]]]]
         
 
 
