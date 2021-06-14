@@ -49,5 +49,6 @@ Laser cut out two 2.5 inch diameter circles out of white felt. Laser cut a 0.8 i
 *** Step 8: LED/RFID/Shake Motor Wiring to the Arduino
 [[https://content.instructables.com/ORIG/FMR/GJQZ/H1JUHB7K/FMRGJQZH1JUHB7K.jpg?auto=webp&frame=1&crop=3:2&width=831&height=1024&fit=bounds&md=bf3c93f9afce0bd4878e7d132982ed4b]]
 *** Important links
-[[instructables.com]]
-[[https://www.instructables.com/Interactive-Cookie-Monster-Plush-Toy/]]
+1.[[https://www.instructables.com/]]
+
+2.[[https://www.instructables.com/Interactive-Cookie-Monster-Plush-Toy/]]
