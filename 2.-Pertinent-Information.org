@@ -29,6 +29,22 @@ after attaching your LilyPad board to your toy. using a stuffing of your choice 
 Make an adorable, lovable, cuddle-able Cookie Monster toy who loves cookies! His eyes light up blue when you give him a cookie, but red if you give him a carrot. Shaker motors vibrate in his stomach if Cookie Monster hasn't had something to eat for a while.
 
 This project was created for Things That Think 2012, a class at the University of Colorado      
-[[![FUVSB6CH1KHAGCT](https://user-images.githubusercontent.com/83800249/121942286-f1fdbf00-cd6d-11eb-882f-524f7c813b20.jpg)]]
+[[https://content.instructables.com/ORIG/FUV/SB6C/H1KHAGCT/FUVSB6CH1KHAGCT.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=acdbd3d3624ece163bf95117c63a1c2f]]
+*** Step 1: Cut Out Pattern
+Using the adobe pattern files  cut out all of the parts for Cookie Monster. Make sure you use furry blue fabric for the body, head, hands and legs. Use white felt for the eyes and black felt for the inside of the mouth.
+*** Step 2: Feet/Legs
+Sew the top and the bottom of the foot together using a sewing machine. The leg looks better if you sew them inside out and then flip them fuzzy-side-out. This hides the seem on the inside of the toy.  Next, fold the leg into a cylinder and sew the edges together. Now sew the bottom of the leg into the hole in the foot and stuff it. Do not sew the top of the legs, this is where they attach to the body. Repeat these steps for the other leg
+*** Step 3: Arms
+Sew the two halves of the arms together inside out, and then flip them fuzzy-side-out to hide the seam. Do not sew the end of the arm that connects to the body. Stuff the arm. Repeat these steps for the other arm.
+*** Step 4: Body
+Marking off a 1 inch section along his side for Velcro goes (giving you access to his innards), sew the rest of the body together making sure not to sew over the section you marked off. Again, you want to sew it so together with the fuzzy sides touching and then flip it inside out to hide the seam. Now that the body is fuzzy side out, you can sew or glue the Velcro in place. Then sew the legs and arms onto the body and stuff with polyester stuffing.
+*** Step 5: Head
+To create the mouth, cut out black felt in the shape and size of the mouth opening. Next, cut out black felt rectangles, one that fits across the top of the mouth, and one that goes along the bottom curve. Mark off a section on the bottom of his head under his mouth, which will not be sewn so that wires can be fed through the bottom of his head. Sew his head together leaving the marked section for his neck un-sewn. 
+*** Step 6: Cookie and Carrot
+Cookie: cut out two circles (roughly 3.5 inches in diameter) from tan felt. Cut out several small, irregular circles from dark brown felt for the chocolate chips. Glue the chocolate chips onto the cookie. Sew the two cookie halves together, leaving a half-inch long section for Velcro. This opening is so the RFID chip can be taken in and out. Stuff the cookie and Velcro it shut. 
 
-
+Carrot: cut out a triangle with a round bottom from orange felt, and three small green rectangle which will become the stem.  Sew the straight edges of the orange triangle together, leaving about an inch un-sewn, attach the Velcro access to the un-sewn area.  Sew the green rectangle to create small cylinders.  Stuff the carrot with polyester filling.  To Finish the carrot place the stem around the open top of the carrot.  Sew around the top of the carrot using a cross stitch.  When you have sewn around the top of the carrot one full time pull the thread tight.  This should close the top of the carrot, pulling the stems together as well.   
+*** Step 7: Eyes
+Laser cut out two 2.5 inch diameter circles out of white felt. Laser cut a 0.8 inch hole in the middle of the white felt circles. Cut out a section of black mesh and sew it over the back of the 0.8 inch hole. Sew the two white felt pieces together, leaving an opening at the bottom. Use a hole-punch to make a hole in the back of the eye. This is where the LED wires will be fed though. Repeat these steps for the other eye.
+*** Step 8: LED/RFID/Shake Motor Wiring to the Arduino
+[[https://content.instructables.com/ORIG/FMR/GJQZ/H1JUHB7K/FMRGJQZH1JUHB7K.jpg?auto=webp&frame=1&crop=3:2&width=831&height=1024&fit=bounds&md=bf3c93f9afce0bd4878e7d132982ed4b]]
