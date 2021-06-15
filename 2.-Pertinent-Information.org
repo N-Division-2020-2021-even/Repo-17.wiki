@@ -14,8 +14,9 @@ The zombie's eyes are made using large (about 1/2" diameter) googly eyes, and mo
 Behind the googly eyes are two RGB LEDs (one for each eye) The red and blue channels are wired in parallel, so that only one Arduino pin is required for each color.  The green channel for each LED is controlled independently, so that we can make the eyes different colors for example, we can turn on the red channel and one green channel to get one yellow eye and one green eye.
 In this was the toy was designed.
 
-The full working of a toy can be seen in this video : https://youtu.be/tUm7Fs_P45E
-https://content.instructables.com/ORIG/FZM/CEBX/H1ERMXN5/FZMCEBXH1ERMXN5.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=dc9d7f87e2136789725dd93278b65d87
+The full working of a toy can be seen in this video : 
+
+      [[https://content.instructables.com/ORIG/FVL/7ING/H1JUE9PN/FVL7INGH1JUE9PN.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=e6092f462eca6822b388f87d5dd845f3]]
 
 ** 2.Lilypad Arduino light-up critter
 
