@@ -1,6 +1,7 @@
 * INTERACTIVE TOYS
 ** concept 1. Plants vs zombies
 
+(https://user-images.githubusercontent.com/83771459/122025108-b226ee00-cde6-11eb-8954-2aa8c4e364ef.jpg)
 This is a project that was created in CSCI 7000: Things That Think at the University of Colorado Boulder.
 The BRAAIIINNNSS  of the zombie is the Arduino. It runs off of a 9 volt battery. 
 The zombie is made from 'moss green' polyester felt, and is sewn using a simple pattern for a rag doll found online (www.sewing.circleofcrafters.com) 
