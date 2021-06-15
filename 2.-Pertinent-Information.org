@@ -51,6 +51,7 @@ Laser cut out two 2.5 inch diameter circles out of white felt. Laser cut a 0.8 i
 *** Step 8: LED/RFID/Shake Motor Wiring to the Arduino
 Wire up the RFID components according to the instructions on the following photo
 [[https://content.instructables.com/ORIG/FMR/GJQZ/H1JUHB7K/FMRGJQZH1JUHB7K.jpg?auto=webp&frame=1&crop=3:2&width=831&height=1024&fit=bounds&md=bf3c93f9afce0bd4878e7d132982ed4b]]
+website: [[ http://hcgilje.wordpress.com/resources/rfid_id12_tagreader/]]
 *** Important links
 1.[[https://www.instructables.com/]]
 
