@@ -1,5 +1,5 @@
 * INTERACTIVE TOYS
-** 1. Plants vs zombies
+** concept 1. Plants vs zombies
 
 This is a project that was created in CSCI 7000: Things That Think at the University of Colorado Boulder.
 The BRAAIIINNNSS  of the zombie is the Arduino. It runs off of a 9 volt battery. 
@@ -18,7 +18,7 @@ The full working of a toy can be seen in this video :
 
       [[https://content.instructables.com/ORIG/FVL/7ING/H1JUE9PN/FVL7INGH1JUE9PN.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=e6092f462eca6822b388f87d5dd845f3]]
 
-** 2.Lilypad Arduino light-up critter
+** concept 2.Lilypad Arduino light-up critter
 
          [[https://content.instructables.com/ORIG/FD3/WZWK/HSVGD7MP/FD3WZWKHSVGD7MP.jpg?auto=webp&frame=1&height=1024&fit=bounds&md=dcd3b8d9caf3d90ed1784183ba5662b5]]
 
@@ -53,3 +53,67 @@ Laser cut out two 2.5 inch diameter circles out of white felt. Laser cut a 0.8 i
 1.[[https://www.instructables.com/]]
 
 2.[[https://www.instructables.com/Interactive-Cookie-Monster-Plush-Toy/]]
+
+**concept 3. Interactive Mike Mozowski Toy**
+
+ 
+  [[![11](https://user-images.githubusercontent.com/84504322/121991760-f5209b80-cdbd-11eb-9593-a0052bb823d4.jpg)]]
+  [[![22](https://user-images.githubusercontent.com/84504322/121991763-f651c880-cdbd-11eb-8623-c66abb9f1546.jpg)]]
+  [[![33](https://user-images.githubusercontent.com/84504322/121991765-f782f580-cdbd-11eb-8c07-50c77c404cb8.jpg)]]
+
+Inspired by a Mike toy laying on my coworker's table, I made this interactive Mike with super light clay and Grove - Starter Kit Plus. 
+
+It's an interactive toy standing by the road, staring whoever takes his cap off. Once his cap is taken off, his eye will start to spin to find the naughty one.
+
+
+Step 1: Sketch
+ 
+ [[![44](https://user-images.githubusercontent.com/84504322/121991768-f81b8c00-cdbd-11eb-997c-a8e7d8a85952.jpg)]]
+[[![55](https://user-images.githubusercontent.com/84504322/121991771-f8b42280-cdbd-11eb-81dc-4959e45ff633.jpg)]]
+
+
+I drew the sketch of my idea as pic 1.
+
+I wanted his eye to rotate when someone takes his cap off. To implement it, I found electronic modules as pic 2.
+
+They are:
+
+1. Seeeduino (an Arduino compatible microcontroller)
+2. Base Shield (an extension board for Grove modules to connect to Seeeduino)
+3. Half ping pong ball (I got it by cutting through a ping pong ball, but you can also find some other doom thing to replace it)
+4. Grove - Servo (create the rotation of the eye)
+5. Grove - Light Sensor (detect if the cap still lays on Mike's head)
+
+
+Step 2: Building the Structure
+ 
+[[![77](https://user-images.githubusercontent.com/84504322/121991774-f9e54f80-cdbd-11eb-8f10-b01d6dd22c63.jpg)]]
+
+I made a plate to fix the eye ball first.
+
+And then implemented the servo and build up the rough structure of  this project. 
+
+
+
+Step 3: Shaping
+ 
+ [[![66](https://user-images.githubusercontent.com/84504322/121991773-f94cb900-cdbd-11eb-942c-2bb53be2c7a5.jpg)]]
+ [[![88](https://user-images.githubusercontent.com/84504322/121991775-fa7de600-cdbd-11eb-9d94-a458946cf62f.jpg)]]
+ 
+
+In this step, I hid the Grove parts in Mike and built up the shape.
+
+The 1st pic is what I got after this step.
+
+
+Step 4: Upload Code
+ 
+[[![99](https://user-images.githubusercontent.com/84504322/121991776-fb167c80-cdbd-11eb-9c10-09d96f4d102f.jpg)]]
+
+Upload the code to your Seeeduino and done. 
+
+Now if you move its cap, it will rotate its eye.
+
+
+
+important links: https://www.instructables.com/Interactive-Mike-Mozowski-Toy/
