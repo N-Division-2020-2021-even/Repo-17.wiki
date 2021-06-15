@@ -103,12 +103,8 @@ And then implemented the servo and build up the rough structure of  this project
 
 In this step, they hid the Grove parts in Mike and built up the shape.
 
-The 1st pic is what they got after this step.
-
-Upload the code to your Seeeduino and done. 
+The 1st pic is what they got after this step. Upload the code to the Seeeduino and done. 
 
 Now if you move its cap, it will rotate its eye.
 
-
-
-important links: https://www.instructables.com/Interactive-Mike-Mozowski-Toy/
+Important links: https://www.instructables.com/Interactive-Mike-Mozowski-Toy/
