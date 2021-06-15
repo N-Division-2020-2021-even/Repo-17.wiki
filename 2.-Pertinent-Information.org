@@ -67,7 +67,7 @@ Inspired by a Mike toy laying on my coworker's table, they made this interactive
 It's an interactive toy standing by the road, staring whoever takes his cap off. Once his cap is taken off, his eye will start to spin to find the naughty one.
 
 
-Step 1: Sketch
+*** Step 1: Sketch
  
  [[![44](https://user-images.githubusercontent.com/84504322/121991768-f81b8c00-cdbd-11eb-997c-a8e7d8a85952.jpg)]]
 [[![55](https://user-images.githubusercontent.com/84504322/121991771-f8b42280-cdbd-11eb-81dc-4959e45ff633.jpg)]]
@@ -85,7 +85,7 @@ They are:
 5. Grove - Light Sensor (detect if the cap still lays on Mike's head)
 
 
-Step 2: Building the Structure
+*** Step 2: Building the Structure
  
 [[![77](https://user-images.githubusercontent.com/84504322/121991774-f9e54f80-cdbd-11eb-8f10-b01d6dd22c63.jpg)]]
 
@@ -95,7 +95,7 @@ And then implemented the servo and build up the rough structure of  this project
 
 
 
-Step 3: Shaping
+*** Step 3: Shaping
  
  [[![66](https://user-images.githubusercontent.com/84504322/121991773-f94cb900-cdbd-11eb-942c-2bb53be2c7a5.jpg)]]
  [[![88](https://user-images.githubusercontent.com/84504322/121991775-fa7de600-cdbd-11eb-9d94-a458946cf62f.jpg)]]
