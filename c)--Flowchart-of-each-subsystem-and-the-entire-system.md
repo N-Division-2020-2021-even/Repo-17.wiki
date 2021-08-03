@@ -1,4 +1,3 @@
-#c)  Flow Chart of each subsystem and entire system.
 
 ## Subsystem 1: Indication Unit
 ![Indication unit](https://user-images.githubusercontent.com/83810803/125391710-905b5f80-e3c2-11eb-80e9-d453e5441dd4.jpeg)
